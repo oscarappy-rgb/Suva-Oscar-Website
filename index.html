@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4fd8">
+<meta name="description" content="Suva Oscar - Website Developer & UI Designer based in Mukerian, Punjab, serving all of India. Affordable, mobile-friendly websites for shops, restaurants and businesses in Delhi, Mumbai, Bengaluru, Hyderabad and every Indian city. Free static, profile,shop, restaurant, Business and E-commerce website. WhatsApp par contact karein.">
+<meta name="keywords" content="Suva Oscar, website developer in India, website designer India, affordable website India, website developer Delhi, website developer Mumbai, website developer Bengaluru, website developer Hyderabad, website developer Chennai, website developer Kolkata, website developer Pune, website developer Jaipur, website developer Lucknow, website developer Chandigarh, shop website, restaurant website, static website, profile website, near me devoloper,html,css, javascript">
+<meta name="geo.region" content="IN">
+<meta name="geo.placename" content="India">
+<meta property="og:title" content="Suva Oscar | Website Developer in India">
+<meta property="og:description" content="Affordable, mobile-friendly websites for shops, restaurants and businesses across India.">
+<meta name="twitter:title" content="Suva Oscar | Website Developer in India">
+<meta name="twitter:description" content="Affordable, mobile-friendly websites for shops, restaurants and businesses across India.">
+
+<title>Suva Oscar | Website Developer & UI Designer in India</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"ProfessionalService",
+ "name":"Suva Oscar",
+ "description":"Website Developer & UI Designer based in Mukerian, Punjab, serving businesses across India.",
+ "url":"https://YOUR-DOMAIN.com/",
+ "image":"https://YOUR-DOMAIN.com/logo.jpg",
+ "priceRange":"Free - ₹1500",
+ "address":{"@type":"PostalAddress","addressLocality":"Mukerian","addressRegion":"Punjab","addressCountry":"IN"},
+ "areaServed":{"@type":"Country","name":"India"},
+ "sameAs":["https://youtube.com/@suvaoscar?si=s1qTd-tqHY7qJdb2","https://www.instagram.com/suvaoscar87458?knvt=MXg3aGw5bjZzNWM2eQ==","https://t.me/suvaoscar"]
+}
+</script>
+<style>
+:root{--blue:#1d4fd8;--blue2:#3b82f6;--deep:#0f2a73;--bg:#f3f7ff;--card:#fff;--ink:#14213d;--muted:#6b7a99;--line:#e3ebfa;--soft:#eaf1ff;--shadow:0 10px 30px rgba(29,79,216,.10);box-sizing:border-box;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1430;--card:#122049;--ink:#eaf0ff;--muted:#9fb0d8;--line:#1f2f63;--soft:#182a5e;--shadow:0 10px 30px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1430;--card:#122049;--ink:#eaf0ff;--muted:#9fb0d8;--line:#1f2f63;--soft:#182a5e;--shadow:0 10px 30px rgba(0,0,0,.35);color-scheme:dark}
+*,*:before,*:after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.ms{font-family:"Material Symbols Rounded";font-weight:400;font-style:normal;font-size:22px;line-height:1;display:inline-block;letter-spacing:normal;white-space:nowrap;font-feature-settings:"liga";-webkit-font-feature-settings:"liga";transition:font-variation-settings .3s,transform .3s;font-variation-settings:"FILL" 0}
+.app{max-width:560px;margin:0 auto;min-height:100vh;background:var(--bg);padding-top:170px;padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
+.top{position:fixed;top:0;left:50%;transform:translateX(-50%);width:min(100%,560px);z-index:20;background:var(--card);border-radius:0 0 22px 22px;overflow:hidden;box-shadow:0 10px 30px rgba(29,79,216,.18)}
+.profile{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--deep),var(--blue) 60%,var(--blue2));color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 18px 14px;display:flex;align-items:center;gap:14px}
+.profile:after{content:"";position:absolute;right:-40px;top:-50px;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.10)}
+.avatar{width:60px;height:60px;border-radius:50%;border:3px solid rgba(255,255,255,.9);background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 6px 16px rgba(0,0,0,.2);position:relative;z-index:1}
+.avatar .ms{font-size:36px;color:var(--blue);font-variation-settings:"FILL" 1}
+.profile h1{font-size:19px;font-weight:800;margin:0 0 3px;letter-spacing:-.3px}
+.skill{font-size:12px;font-weight:500;color:#dbe7ff;margin:0 0 6px}
+.age{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:600;background:rgba(255,255,255,.16);padding:4px 10px;border-radius:20px;margin:0}
+.age .ms{font-size:14px}
+main{padding:22px 16px}
+.page{display:none}.page.active{display:block;animation:pageIn .45s cubic-bezier(.22,.8,.3,1)}
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:10.5px;text-transform:uppercase;letter-spacing:1.8px;color:var(--blue);font-weight:800;margin:0 0 6px}
+.heading{font-size:21px;font-weight:800;margin:0 0 16px;letter-spacing:-.4px}
+.sub{color:var(--muted);font-size:12.5px;font-weight:500;margin:-9px 0 18px}
+.post,.project-card,.price-card,.about-card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+.post:hover,.project-card:hover,.price-card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(29,79,216,.16)}
+.post{padding:16px;margin-bottom:13px;animation:pageIn .5s both}
+.post-top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.mini-avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;font-weight:700;font-size:12px}
+.post-author{font-size:13px;font-weight:700}.post-date{font-size:11px;color:var(--muted);margin-top:2px}
+.post p{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 14px;font-weight:500}
+.post-actions{display:flex;gap:8px;border-top:1px solid var(--line);padding-top:10px}
+.action{display:inline-flex;align-items:center;gap:6px;border:0;background:none;color:var(--muted);font:600 12px "Montserrat",sans-serif;cursor:pointer;padding:7px 11px;border-radius:10px;transition:background .25s,color .25s}
+.action:hover{background:var(--soft);color:var(--blue)}.action .ms{font-size:19px}
+.action.liked{color:#e0365f}.action.liked .ms{font-variation-settings:"FILL" 1;animation:pop .4s}
+@keyframes pop{50%{transform:scale(1.4)}}
+.more{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;border:1px dashed var(--blue2);background:transparent;color:var(--blue);padding:12px;border-radius:14px;font:700 12.5px "Montserrat",sans-serif;cursor:pointer;transition:background .25s}
+.more:hover{background:var(--soft)}.empty{padding:18px;text-align:center;color:var(--muted);font-size:12.5px;font-weight:600}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.project-card{padding:20px 10px;text-align:center}
+.project-logo{width:68px;height:68px;border-radius:50%;margin:0 auto 12px;background:linear-gradient(145deg,var(--soft),#cfe0ff);display:grid;place-items:center;color:var(--blue);transition:transform .35s}
+.project-logo .ms{font-size:32px;font-variation-settings:"FILL" 1}.project-card:hover .project-logo{transform:scale(1.1) rotate(-6deg)}
+.project-card h3{font-size:13px;font-weight:700;margin:0 0 12px}
+.open-btn,.demo-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;border:0;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:9px 16px;font:700 12px "Montserrat",sans-serif;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.open-btn:hover,.demo-btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(29,79,216,.3)}.open-btn .ms{font-size:16px}
+.price-list{display:grid;gap:13px}.price-card{padding:17px}
+.price-head{display:flex;justify-content:space-between;gap:10px;margin-bottom:12px}
+.price-head h3{font-size:15px;font-weight:700;margin:0 0 4px}.price-head p{font-size:11.5px;color:var(--muted);margin:0;font-weight:500}
+.price{font-size:19px;font-weight:800;color:var(--blue);text-align:right;white-space:nowrap}.price small{display:block;font-size:9.5px;color:var(--muted);font-weight:600}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;margin:0 0 14px;padding:0;list-style:none}
+.benefits li{font-size:11px;font-weight:500;color:var(--muted);display:flex;gap:5px;align-items:center}.benefits .ms{font-size:16px;color:var(--blue);font-variation-settings:"FILL" 1}
+.price-btns{display:flex;gap:8px}.demo-btn{flex:1;padding:11px}.wa-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:10px;background:linear-gradient(135deg,#25d366,#128c4a);color:#fff;padding:11px;font:700 12px "Montserrat",sans-serif;cursor:pointer;transition:transform .25s,box-shadow .25s}.wa-btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(18,140,74,.3)}.wa-btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.about-card{padding:17px;margin-bottom:13px}.about-card h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:14.5px;font-weight:700}.about-card h3 .ms{color:var(--blue);font-size:21px}
+.detail{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px;font-weight:500;color:var(--muted)}.detail:last-child{border:0}.detail b{color:var(--ink);min-width:82px;font-weight:700}
+.socials{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.socials a{display:flex;flex-direction:column;align-items:center;gap:7px;border:1px solid var(--line);background:var(--soft);border-radius:16px;padding:14px 4px;font-size:10.5px;font-weight:700;color:var(--blue);transition:transform .3s,background .3s,color .3s,box-shadow .3s}.socials a:hover{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;transform:translateY(-3px);box-shadow:0 10px 22px rgba(29,79,216,.28)}.socials svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.footer-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}.footer-links button{border:0;background:none;color:var(--muted);font:600 11px "Montserrat",sans-serif;cursor:pointer;padding:6px 8px;border-radius:8px;transition:color .2s,background .2s}.footer-links button:hover{color:var(--blue);background:var(--soft)}
+.nav{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--card);padding:8px}
+.nav button{display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;color:var(--muted);font:700 10.5px "Montserrat",sans-serif;padding:8px 4px;border-radius:15px;cursor:pointer;transition:background .3s,color .3s,transform .3s}
+.nav button.active{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;box-shadow:0 6px 16px rgba(29,79,216,.3)}.nav button.active .ms{font-variation-settings:"FILL" 1}
+.modal{position:fixed;inset:0;background:rgba(8,17,50,.55);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:22px;z-index:40;opacity:0;pointer-events:none;transition:opacity .3s}.modal.show{opacity:1;pointer-events:auto}
+.modal-box{background:var(--card);width:min(100%,380px);border-radius:20px;padding:22px;box-shadow:0 25px 70px rgba(0,0,0,.25);transform:translateY(20px) scale(.96);transition:transform .35s cubic-bezier(.22,.8,.3,1)}.modal.show .modal-box{transform:none}
+.modal-box h3{margin:0 0 9px;font-size:17px;font-weight:800}.modal-box p{font-size:12.5px;color:var(--muted);line-height:1.7;font-weight:500;margin:0 0 17px}
+.close{width:100%;border:0;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;border-radius:12px;padding:12px;font:700 13px "Montserrat",sans-serif;cursor:pointer}
+.toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translate(-50%,12px);background:var(--deep);color:#fff;padding:11px 18px;border-radius:30px;font-size:12px;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:50;max-width:calc(100% - 32px);text-align:center;line-height:1.5;border-radius:16px}.toast.show{opacity:1;transform:translate(-50%,0)}
+.img-box{width:min(100%,460px)}.img-wrap{border-radius:14px;overflow:hidden;background:var(--soft);margin-bottom:14px;min-height:150px;display:grid;place-items:center}.img-wrap img{width:100%;max-height:60vh;object-fit:contain;display:block}.img-ph{padding:30px 18px;text-align:center;font-size:12px;font-weight:600;color:var(--muted);line-height:1.7}.img-ph .ms{display:block;font-size:40px;color:var(--blue);margin-bottom:8px}
+a{color:inherit;text-decoration:none}
+.is-admin .top,.is-admin .app{display:none}
+.footer-links a{color:var(--muted);font:600 11px "Montserrat",sans-serif;padding:6px 8px;border-radius:8px;transition:color .2s,background .2s}.footer-links a:hover{color:var(--blue);background:var(--soft)}
+.a-wrap{max-width:560px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top,0px)) 16px 40px;animation:pageIn .45s both}
+.a-head{display:flex;align-items:center;gap:12px;margin-bottom:16px;background:linear-gradient(135deg,var(--deep),var(--blue) 60%,var(--blue2));color:#fff;padding:16px;border-radius:20px}.a-head .ms{font-size:34px}.a-head h1{margin:0;font-size:18px;font-weight:800}.a-head p{margin:2px 0 0;font-size:11px;opacity:.85}
+.avatar .ms[hidden],.avatar img[hidden]{display:none!important}.avatar img,.mini-avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}.mini-avatar{overflow:hidden}
+.dbstat{font-size:11px;font-weight:700;color:var(--muted);margin:-4px 4px 14px;line-height:1.5}.dbstat.ok{color:#128c4a}.dbstat.bad{color:#d6334f}.amsg{padding:12px 14px;border-radius:14px;font-size:12px;font-weight:600;margin-bottom:14px;line-height:1.5}.amsg.ok{background:#e6f9ee;color:#0e6b39}.amsg.bad{background:#ffeaee;color:#b3203f}
+.a-site{margin-left:auto;background:rgba(255,255,255,.18);padding:8px 12px;border-radius:10px;font-size:11px;font-weight:700}
+.pv{margin:0 0 10px}.pv img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}.pv.sq img{width:96px;aspect-ratio:1;border-radius:50%}.pv span{display:block;font-size:11px;color:var(--muted);font-weight:600;margin-top:6px}
+.arow{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.arow:last-child{border:0}.arow img{width:84px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--soft)}.arow img.lg{width:48px;aspect-ratio:1;border-radius:50%}
+.arow .t{flex:1;min-width:0;font-size:12px;font-weight:600}.arow .t small{display:block;color:var(--muted);font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.arow .action{color:#d6334f}.socials a,.socials a:hover{text-decoration:none}
+.post-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin-bottom:12px;display:block;background:var(--soft)}
+.lc{min-width:8px}.del{display:none!important;margin-left:auto;color:#d6334f!important}body.admin .del{display:inline-flex!important}
+.project-logo{overflow:hidden}.project-logo img{width:100%;height:100%;object-fit:cover}.project-card{position:relative}.project-card .del{position:absolute;top:6px;right:6px;margin:0;padding:5px}
+.viewer{position:fixed;inset:0;background:rgba(6,12,38,.9);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;z-index:60;opacity:0;pointer-events:none;transition:opacity .3s;padding:64px 18px 24px}.viewer.show{opacity:1;pointer-events:auto}
+.viewer img{max-width:min(100%,420px);max-height:100%;object-fit:contain;border-radius:16px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5);transform:scale(.94);transition:transform .35s}.viewer.show img{transform:none}
+.viewer .img-ph{color:#dbe7ff}.x{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:14px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:var(--blue);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:transform .25s}.x:hover{transform:rotate(90deg)}
+.field{width:100%;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:12px;padding:11px 12px;font:500 13px "Montserrat",sans-serif;margin-bottom:10px;outline:0;transition:border-color .25s}.field:focus{border-color:var(--blue2)}textarea.field{resize:vertical;min-height:70px}
+.modal-box{max-height:88vh;overflow:auto}.ghost{background:var(--soft);color:var(--blue);margin-top:10px}.close:disabled{opacity:.6}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:14px}.seg button{border:0;background:var(--soft);color:var(--muted);padding:10px;border-radius:11px;font:700 12px "Montserrat",sans-serif;cursor:pointer;transition:.25s}.seg button.on{background:var(--blue);color:#fff}
+.lbl{display:block;font-size:11px;font-weight:700;color:var(--muted);margin:0 0 6px}
+img:not(#viewImg):not([hidden]){cursor:zoom-in}.viewer img{max-width:min(100%,900px)}
+.search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:3px 14px;margin-bottom:16px;box-shadow:var(--shadow);transition:border-color .3s,box-shadow .3s}
+.search:focus-within{border-color:dodgerblue;box-shadow:0 0 0 4px rgba(30,144,255,.18)}.search .ms{color:dodgerblue}
+.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:500 13px "Montserrat",sans-serif;padding:12px 0;-webkit-appearance:none;appearance:none}
+.project-card{background:linear-gradient(160deg,dodgerblue,#1672e0);border:0;color:#fff;overflow:hidden;position:relative;padding:22px 10px;transition:transform .4s cubic-bezier(.22,.8,.3,1),box-shadow .4s}
+.project-card:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-130%);transition:transform .9s;pointer-events:none}
+.project-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(30,144,255,.4)}.project-card:hover:before{transform:translateX(130%)}
+.project-card .project-logo{background:#fff;border:3px solid rgba(255,255,255,.6);box-shadow:0 8px 20px rgba(8,40,110,.3);color:dodgerblue}
+.project-card h3{color:#fff;font-weight:700;font-size:13.5px;padding:0 6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.project-card .open-btn{background:#fff;color:#1672e0;box-shadow:0 6px 16px rgba(8,40,110,.25)}.project-card .open-btn:hover{transform:translateY(-2px) scale(1.04)}
+@media(min-width:600px){body{padding:20px 0}.top{top:20px;border-radius:28px 28px 22px 22px}.app{border-radius:28px;overflow:hidden;min-height:calc(100vh - 40px);box-shadow:0 20px 60px rgba(29,79,216,.12)}}
+@media(max-width:360px){.project-grid{gap:10px}.benefits{grid-template-columns:1fr}.profile h1{font-size:19px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.dl-btn{margin-left:auto;position:relative;z-index:2;flex:none;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.18);color:#fff;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px);transition:transform .3s,background .3s}
+.dl-btn:hover{background:rgba(255,255,255,.3);transform:translateY(-2px)}
+.dl-btn .ms{font-size:22px}
+
+
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;width:100%}
+.btn-row .demo-btn{flex:1 1 130px;min-width:0;justify-content:center;padding:12px 10px}
+
+</style>
+</head>
+<body>
+<div class="top" id="top">
+  <header class="profile">
+    <div class="avatar">
+     
+      <img id="logoImg" src="logo.jpg" alt="Profile logo">
+      <span class="ms" hidden>person</span>
+    </div>
+    <div>
+      <h1>Suva Oscar</h1>
+      <p class="skill">Website Developer · UI Designer</p>
+      <p class="age"><span class="ms">verified</span><span id="ageTxt">Profile created · Today</span></p>
+    </div>
+    
+      <button class="dl-btn" id="installTop" aria-label="Install app" hidden><span class="ms">download</span></button>
+</header>
+  </header>
+  
+  
+<nav class="nav" aria-label="Main navigation">
+  <button class="active" data-page="home"><span class="ms">home</span>Home</button>
+  <button data-page="project"><span class="ms">web</span>Project</button>
+  <button data-page="prices"><span class="ms">design_services</span>Service</button>
+  <button data-page="about"><span class="ms">person</span>About</button>
+</nav>
+</div>
+
+<div class="app">
+  <main>
+    <section class="page active" id="home">
+    <h2 class="heading">Latest Posts</h2>
+      <div id="feed"></div>
+      <div class="empty" id="feedEmpty" hidden>no posts</div>
+    </section>
+
+    <section class="page" id="project">
+   <h2 class="heading">My Projects</h2>
+      <p class="sub">Explore website and projects.</p>
+      <div class="search"><span class="ms">search</span><input id="projSearch" type="search" placeholder="Search Project" autocomplete="off"></div>
+      <div class="project-grid" id="projects"></div>
+    </section>
+
+    <section class="page" id="prices">
+    <h2 class="heading">Our Services</h2>
+      <p class="sub">Choose a package that suits your needs.</p>
+      <div class="price-list" id="packages"></div>
+    </section>
+
+    <section class="page" id="about">
+    <h2 class="heading">About Me</h2>
+      <div class="about-card">
+        <h3><span class="ms">badge</span>Person Details</h3>
+        <div class="detail"><b>Name</b><span>Suva Oscar</span></div>
+        <div class="detail"><b>Profession</b><span>Website Developer</span></div>
+        <div class="detail"><b>Skills</b><span>Website design, HTML, CSS, JavaScript</span></div>
+        <div class="detail"><b>Create</b><span>Website And Apk</span></div>
+        <div class="detail"><b>Experience</b><span>2 years</span></div>
+        
+        
+      </div>
+      <div class="about-card">
+        <h3><span class="ms">call</span>Contact Details</h3>
+        <div class="detail"><b>Phone</b><span>+919914387458</span></div>
+        <div class="detail"><b>Email</b><span>connectindustrial8@gmail.com</span></div>
+      </div>
+      <div class="about-card">
+        <h3><span class="ms">location_on</span>Address Details</h3>
+        <div class="detail"><b>Address</b><span>Mukerian Punjab India</span></div>
+        <div class="detail"><b>City</b><span>Hoshiarpur</span></div>
+        <div class="detail"><b>State</b><span>Punjab</span></div>
+        <div class="detail"><b>Country</b><span>India</span></div>
+      </div>
+      
+      
+     <div class="about-card">
+  <h3><span class="ms">ios_share</span>Share Profile</h3>
+  <div class="btn-row">
+    <button class="demo-btn" id="shareProfile"><span class="ms" style="font-size:18px">ios_share</span>Share Profile</button>
+    <button class="demo-btn" id="installBtn" hidden><span class="ms" style="font-size:18px">download</span>Download App</button>
+  </div>
+</div>        
+        
+      <div class="about-card">
+        <h3><span class="ms">share</span>Social Links</h3>
+        <div class="socials">
+          <a href="https://youtube.com/@suvaoscar?si=-uSWJTvmKCPM70MG" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>YouTube</a>
+          <a href="https://www.instagram.com/suvaoscar87458?gwpx=MXg3aGw5bjZzNWM2eQ==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram</a>
+          <a href="https://wa.me/message/E7O4Y23CMPU7J1" id="soWa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 8.5c0 3 3 6 6 6l1.2-1.4-2-1-.9.7a4 4 0 0 1-1.9-1.9l.7-.9-1-2z"/></svg>WhatsApp</a>
+          <a href="https://t.me/suvaoscar" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>Telegram</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <button data-info="aboutInfo">About</button><button data-info="privacy">Privacy Policy</button><button data-info="help">Help</button><button data-info="contactInfo">Terms</button><a href="?admin=1" target="_blank" rel="noopener">Devoloper</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box"><h3 id="modalTitle">Information</h3><p id="modalText"></p><button class="close" id="closeModal">Close</button></div>
+</div>
+<div class="viewer" id="viewer"><button class="x" id="closeViewer" aria-label="Close"><span class="ms">close</span></button><img id="viewImg" alt="" hidden><div class="img-ph" id="viewPh" hidden><span class="ms">image</span>Not Showing Demo Image</div></div>
+<div id="adminApp" hidden><div class="a-wrap">
+  <div class="a-head"><span class="ms">admin_panel_settings</span><div><h1>Admin Panel</h1><p>Suva Oscar</p></div><a class="a-site" href="./">Website</a></div>
+  <div class="dbstat" id="dbStat"></div><div class="amsg" id="aMsg" hidden></div>
+  <div class="about-card" id="aLogin"><h3><span class="ms">lock</span>Login</h3><input class="field" id="aEmail" type="email" placeholder="Admin email" autocomplete="username"><input class="field" id="aPass" type="password" placeholder="Password" autocomplete="current-password"><button class="close" id="loginBtn">Login</button></div>
+  <div id="aPanel" hidden>
+        <div class="about-card"><h3><span class="ms">add_photo_alternate</span>New Post</h3>
+      <label class="lbl">Image (landscape 900*500, 1 MB Maximum)</label>
+      <input class="field" id="pImg" type="file" accept="image/*">
+      <div class="pv" id="pPv" hidden><img alt="Preview"><span></span></div>
+      <textarea class="field" id="pCap" placeholder="Caption (optional)"></textarea>
+      <button class="close" id="postBtn">Upload Post</button></div>
+    <div class="about-card"><h3><span class="ms">add_link</span>New Project</h3>
+      <label class="lbl">Project logo</label>
+      <input class="field" id="jLogo" type="file" accept="image/*">
+      <div class="pv sq" id="jPv" hidden><img alt="Preview"><span></span></div>
+      <input class="field" id="jName" placeholder="Project name"><input class="field" id="jLink" placeholder="Project link (https://...)">
+      <button class="close" id="projBtn">Upload Project</button></div>
+    <div class="about-card"><h3><span class="ms">photo_library</span>All Posts</h3><div id="aPosts"></div></div>
+    <div class="about-card"><h3><span class="ms">folder_open</span>All Projects</h3><div id="aProjects"></div></div>
+    <button class="close ghost" id="logoutBtn">Logout</button>
+  </div>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let toastTimer;
+function toast(m,ms=2400){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),ms)}
+
+/* ===== SETTINGS ===== */
+const FIREBASE_CONFIG={apiKey:"AIzaSyCL4W4WCw2nU1cJOEz9xtFpC8ecddAsRtQ",authDomain:"online-service-5a9a2.firebaseapp.com",projectId:"online-service-5a9a2",storageBucket:"online-service-5a9a2.firebasestorage.app",messagingSenderId:"951216915464",appId:"1:951216915464:web:ea88ae43f320882cf1bdbd"};
+/* Realtime Database URL apne aap detect hota hai. Agar fir bhi connect na ho to Console wala URL yahan sabse upar daal dein. */
+const DB_URLS=["https://online-service-5a9a2-default-rtdb.firebaseio.com","https://online-service-5a9a2-default-rtdb.asia-southeast1.firebasedatabase.app","https://online-service-5a9a2-default-rtdb.europe-west1.firebasedatabase.app"];
+const CLOUDINARY={cloudName:"dftdgrvcr",uploadPreset:"unsigned_gallary"};
+const WA_NUMBER="+919914387458"; /* country code ke saath, bina + ke */
+const PIN_NEWEST=true; /* true: nayi post top par, baaki random */
+
+const ADMIN=new URLSearchParams(location.search).has("admin");
+const READY=!!window.firebase&&!FIREBASE_CONFIG.apiKey.startsWith("YOUR");
+let db=null,auth=null;
+if(READY){try{firebase.initializeApp(FIREBASE_CONFIG);auth=firebase.auth()}catch(e){console.error(e)}}
+const TS=()=>firebase.database.ServerValue.TIMESTAMP;
+
+/* ---- Database auto-connect ---- */
+function pickDb(){
+ return new Promise(resolve=>{
+  let cached=null;try{cached=localStorage.getItem("dburl")}catch(e){}
+  const urls=cached?[cached,...DB_URLS.filter(u=>u!==cached)]:DB_URLS;
+  let done=false;const list=[];
+  urls.forEach(u=>{
+   try{
+    const d=firebase.app().database(u);list.push(d);
+    d.ref(".info/connected").on("value",sn=>{
+     if(sn.val()&&!done){done=true;try{localStorage.setItem("dburl",u)}catch(e){}list.forEach(x=>{if(x!==d){try{x.goOffline()}catch(e){}}});resolve(d)}
+    });
+   }catch(e){console.warn(e)}
+  });
+  setTimeout(()=>{if(!done)resolve(null)},10000);
+ });
+}
+const dbReady=(READY&&auth)?pickDb().then(d=>(db=d)):Promise.resolve(null);
+const getDb=()=>dbReady.then(d=>{if(!d)throw new Error("Database se connect nahi ho paya: Realtime Database ka URL check karein");return d});
+function withTimeout(p,ms,msg){let t;return Promise.race([Promise.resolve(p),new Promise((_,rej)=>{t=setTimeout(()=>rej(new Error(msg)),ms)})]).finally(()=>clearTimeout(t))}
+
+/* ---- helpers ---- */
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let liked=new Set();try{liked=new Set(JSON.parse(localStorage.getItem("liked")||"[]"))}catch(e){}
+const saveLiked=()=>{try{localStorage.setItem("liked",JSON.stringify([...liked]))}catch(e){}};
+const fullUrl=u=>/^https?:\/\//i.test(u)?u:"https://"+u;
+function errMsg(e){
+ const c=(e&&e.code)||"",m=(e&&e.message)||String(e||"");
+ if(/invalid-credential|wrong-password|user-not-found|invalid-email/.test(c))return"Wrong Email And Password";
+ if(c==="auth/network-request-failed")return"Check Internet Connection";
+ if(c==="auth/operation-not-supported-in-this-environment")return"Page ko https hosting par kholiye";
+ if(c==="auth/unauthorized-domain")return"Is domain ko Firebase Authorized domains mein add karein";
+ if(c==="auth/too-many-requests")return"Try Again Later";
+ if(/PERMISSION_DENIED/i.test(c+m))return"Permission denied: Check Rules";
+ if(/Failed to fetch|NetworkError|Load failed/i.test(m))return"Internet Connected";
+ return m||"Error";
+}
+
+/* ---- Image: crop + compress (hamesha 1 MB se kam) ---- */
+function loadImg(f){return new Promise((res,rej)=>{const u=URL.createObjectURL(f),i=new Image();i.onload=()=>{URL.revokeObjectURL(u);res(i)};i.onerror=()=>rej(new Error("Image Is Not Read Try Again"));i.src=u})}
+async function prepImage(f,mode){
+ const img=await loadImg(f);let sw=img.naturalWidth,sh=img.naturalHeight,sx=0,sy=0,tw,th;
+ if(mode==="wide"){const r=16/9;if(sw/sh>r){const nw=sh*r;sx=(sw-nw)/2;sw=nw}else{const nh=sw/r;sy=(sh-nh)/2;sh=nh}tw=Math.min(1280,Math.round(sw));th=Math.round(tw*9/16)}
+ else{const m=Math.min(sw,sh);sx=(sw-m)/2;sy=(sh-m)/2;sw=sh=m;tw=th=Math.min(512,Math.round(m))}
+ const cv=document.createElement("canvas");cv.width=tw;cv.height=th;const cx=cv.getContext("2d");cx.fillStyle="#fff";cx.fillRect(0,0,tw,th);cx.drawImage(img,sx,sy,sw,sh,0,0,tw,th);
+ let q=.9,blob;
+ for(let i=0;i<6;i++){blob=await new Promise(r=>cv.toBlob(r,"image/jpeg",q));if(blob&&blob.size<=1048576)break;q-=.15}
+ if(!blob)throw new Error("Image compress is not");return blob;
+}
+async function upload(blob){
+ const fd=new FormData();fd.append("file",blob,"image.jpg");fd.append("upload_preset",CLOUDINARY.uploadPreset);
+ const r=await fetch(`https://api.cloudinary.com/v1_1/${CLOUDINARY.cloudName}/image/upload`,{method:"POST",body:fd});
+ const j=await r.json();if(!j.secure_url)throw new Error("Cloudinary: "+(j.error&&j.error.message||"upload fail"));
+ return j.secure_url.replace("/upload/","/upload/f_auto,q_auto/");
+}
+
+/* ---- HOME posts (public, read-only) ---- */
+const logoImg=$("#logoImg");
+const logoSrc=()=>logoImg.getAttribute("src");
+let logoOk=!!logoSrc();
+function logoFallback(){logoOk=false;logoImg.hidden=true;$(".avatar .ms").hidden=false;$$(".mini-avatar").forEach(m=>{m.textContent="SO"})}
+logoImg.addEventListener("error",logoFallback);
+if(logoImg.complete&&!logoImg.naturalWidth)logoFallback();
+const cards=new Map();
+function fillCard(c){
+ const {el,p}=c;
+ $("p",el).textContent=p.caption||"";$("p",el).hidden=!p.caption;
+ const img=$(".post-img",el);if(img&&img.getAttribute("src")!==p.imageUrl)img.src=p.imageUrl;
+ $(".lc",el).textContent=p.likes||0;
+ $(".like",el).classList.toggle("liked",liked.has(c.id));
+}
+function addCard(id,p,top){
+ const el=document.createElement("article");el.className="post";
+ el.innerHTML=`<div class="post-top"><div class="mini-avatar">SO</div><div><div class="post-author">Suva Oscar</div></div></div>${p.imageUrl?'<img class="post-img" alt="Post image" loading="lazy">':''}<p></p><div class="post-actions"><button class="action like" aria-label="Like"><span class="ms">favorite</span><span class="lc">0</span></button><button class="action share" aria-label="Share"><span class="ms">ios_share</span>Share</button></div>`;
+ const c={id,el,p};cards.set(id,c);fillCard(c);
+ if(logoOk){const m=$(".mini-avatar",el);m.innerHTML='<img alt="">';$("img",m).src=logoSrc()}
+ $(".like",el).addEventListener("click",()=>toggleLike(c));
+ $(".share",el).addEventListener("click",()=>sharePost(c.p));
+ top?$("#feed").prepend(el):$("#feed").append(el);
+}
+async function toggleLike(c){
+ const was=liked.has(c.id);was?liked.delete(c.id):liked.add(c.id);saveLiked();
+ c.p.likes=Math.max(0,(c.p.likes||0)+(was?-1:1));fillCard(c);
+ if(!db)return;
+ try{await db.ref("posts/"+c.id+"/likes").transaction(v=>Math.max(0,(v||0)+(was?-1:1)))}
+ catch(e){was?liked.add(c.id):liked.delete(c.id);saveLiked();toast("Not Saved")}
+}
+async function sharePost(p){
+ const text=p.caption||"Suva Oscar";
+ try{
+  if(p.imageUrl&&navigator.canShare){
+   const b=await (await fetch(p.imageUrl)).blob();
+   const f=new File([b],"post."+((b.type||"image/jpeg").split("/")[1]||"jpg"),{type:b.type||"image/jpeg"});
+   if(navigator.canShare({files:[f]})){await navigator.share({files:[f],text});return}
+  }
+  if(navigator.share){await navigator.share({title:"Suva Oscar",text,url:p.imageUrl||location.href});return}
+  await navigator.clipboard.writeText(p.imageUrl||location.href);toast("Link copied");
+ }catch(e){if(e.name!=="AbortError")toast("Try Again Later")}
+}
+let PROJECTS=[];
+function renderProjects(list){PROJECTS=list;drawProjects()}
+function drawProjects(){
+ const g=$("#projects"),q=($("#projSearch").value||"").trim().toLowerCase();g.innerHTML="";
+ const list=PROJECTS.filter(p=>(p.name||"").toLowerCase().includes(q));
+ if(!list.length){g.innerHTML='<div class="empty" style="grid-column:1/-1">'+(PROJECTS.length?"Koi project nahi mila":"Abhi koi project nahi hai")+'</div>';return}
+ list.forEach(pr=>{
+  const c=document.createElement("div");c.className="project-card";
+  c.innerHTML=`<div class="project-logo">${pr.logoUrl?'<img alt="" loading="lazy">':'<span class="ms">language</span>'}</div><h3></h3><button class="open-btn">Open<span class="ms">arrow_outward</span></button>`;
+  if(pr.logoUrl)$("img",c).src=pr.logoUrl;$("h3",c).textContent=pr.name;
+  $(".open-btn",c).addEventListener("click",()=>window.open(fullUrl(pr.link),"_blank","noopener"));
+  g.appendChild(c);
+ });
+}
+$("#projSearch").addEventListener("input",drawProjects);
+function startPublic(){
+ const empty=$("#feedEmpty");
+ if(!READY){
+  shuffle([["Welcome to my website! I create modern, responsive websites for shops, restaurants and businesses.",3],["A good website should look premium, load fast and work beautifully on mobile.",5]]).forEach(([caption,likes],i)=>addCard("demo"+i,{caption,likes},false));
+  renderProjects([{name:"Shop Website",link:"example.com"},{name:"Restaurant Website",link:"example.com"}]);empty.hidden=true;return;
+ }
+ if(!db){empty.textContent="Database Is not Connected Please Try Again !";empty.hidden=false;renderProjects([]);return}
+ let first=true;
+ db.ref("posts").orderByChild("createdAt").limitToLast(40).on("value",snap=>{
+  const items=[];snap.forEach(ch=>{items.push({id:ch.key,...ch.val()})});items.reverse();
+  if(first){first=false;const arr=items.slice();const newest=PIN_NEWEST?arr.shift():null;shuffle(arr);if(newest)arr.unshift(newest);arr.forEach(d=>addCard(d.id,d,false))}
+  else{
+   const ids=new Set(items.map(i=>i.id));
+   items.slice().reverse().forEach(d=>{if(cards.has(d.id)){const c=cards.get(d.id);c.p=d;fillCard(c)}else addCard(d.id,d,true)});
+   [...cards.keys()].forEach(id=>{if(!ids.has(id)){cards.get(id).el.remove();cards.delete(id)}});
+  }
+  empty.textContent="no posts";empty.hidden=cards.size>0;
+ },()=>{empty.textContent="Posts loading";empty.hidden=false});
+ db.ref("projects").orderByChild("createdAt").on("value",snap=>{const l=[];snap.forEach(ch=>{l.push({id:ch.key,...ch.val()})});renderProjects(l.reverse())},()=>renderProjects([]));
+}
+
+/* ---- PRICES ---- */
+const viewer=$("#viewer"),viewImg=$("#viewImg"),viewPh=$("#viewPh");
+function openDemo(name,src){
+ viewImg.hidden=true;viewPh.hidden=true;viewImg.alt=name+" demo";
+ viewImg.onload=()=>{viewImg.hidden=false;viewPh.hidden=true};
+ viewImg.onerror=()=>{viewImg.hidden=true;viewPh.hidden=false};
+ if(src)viewImg.src=src;else{viewImg.removeAttribute("src");viewPh.hidden=false}
+ viewer.classList.add("show");
+}
+const closeDemo=()=>viewer.classList.remove("show");
+$("#closeViewer").addEventListener("click",closeDemo);
+viewer.addEventListener("click",e=>{if(e.target===viewer)closeDemo()});
+const waIcon='<svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 8.5c0 3 3 6 6 6l1.2-1.4-2-1-.9.7a4 4 0 0 1-1.9-1.9l.7-.9-1-2z"/></svg>';
+/* SERVICES: har website ka naam, price, demo image, WhatsApp message aur 6 benefits alag hain. Yahin se badal sakte hain. */
+const SERVICES=[
+ {name:"Static Website",price:"FREE",type:"Static Website",desc:"One-page starter website",img:"Static.jpg",
+  greet:"Namaste! Mujhe Static Website ke baare mein baat karni hai.",talk:"Mujhe ek simple one-page website chahiye. Kya aap details aur timeline bata sakte hain?",
+  benefits:["One-page clean layout","Mobile responsive design","Fast loading (bina database)","Contact details section","Social media links","Maintenance Free"]},
+ {name:"Profile Website",price:"FREE",type:"Profile Website",desc:"Personal profile website",img:"profile.jpg",
+  greet:"Namaste! Mujhe Profile Website ke baare mein baat karni hai.",talk:"Mujhe apni personal profile website banwani hai. Kya aap process bata sakte hain?",
+  benefits:["Profile photo and details","Skills and about section","Mobile responsive design","Contact section","Storage Include","Maintenance 200/Month"]},
+ {name:"Shop Website",price:"₹400",type:"Shop Website",desc:"Showcase products and services",img:"shop.jpg",
+  greet:"Namaste! Mujhe Shop Website ke baare mein baat karni hai.",talk:"Meri dukaan ke liye website chahiye jisme products dikhein. Kya aap details bata sakte hain?",
+  benefits:["Product showcase grid","Product images and prices","WhatsApp order button","Mobile responsive design","Contact section","Maintenance 250/Month"]},
+ {name:"Restaurant Website",price:"₹400",type:"Restaurant Website",desc:"Menu and restaurant information",img:"resto.jpg",
+  greet:"Namaste! Mujhe Restaurant Website ke baare mein baat karni hai.",talk:"Mere restaurant ke liye menu wali website chahiye. Kya aap details bata sakte hain?",
+  benefits:["Digital menu section","Food photo gallery","Opening hours and location","WhatsApp order button","Mobile responsive design","Maintenance 300rs"]},
+ {name:"Business Website",price:"₹800",type:"Business Website",desc:"Upload, manage and share documents",img:"Buss.jpg",
+  greet:"Namaste! Mujhe Document Website ke baare mein baat karni hai.",talk:"Mujhe documents upload aur share karne wali website chahiye. Kya aap process bata sakte hain?",
+  benefits:["Document upload and download","Organised document sections","Search document by name","Mobile responsive design","Secure admin panel","Maintenance 500rs"]},
+ {name:"E- Commerce Website",price:"₹1500",type:"Delivered Product Website",desc:"Table-wise ordering for restaurants",img:"deli.jpg",
+  greet:"Namaste! Mujhe Delivery On Table Website ke baare mein baat karni hai.",talk:"Mujhe aisi website chahiye jisme customer table se order kar sake. Kya aap demo aur details bata sakte hain?",
+  benefits:["Table-wise QR ordering","Menu with food photos","Order sent to WhatsApp","Table number in every order","Admin menu control","Maintenance 800rs"]}
+];
+SERVICES.forEach(sv=>{
+ const c=document.createElement("article");c.className="price-card";
+ c.innerHTML=`<div class="price-head"><div><h3>${sv.name}</h3><p>${sv.desc}</p></div><div class="price">${sv.price}<small>${sv.price==="FREE"?"Forever free":"Starting price"}</small></div></div><ul class="benefits">${sv.benefits.map(x=>`<li><span class="ms">check_circle</span>${x}</li>`).join("")}</ul><div class="price-btns"><button class="demo-btn"><span class="ms" style="font-size:18px">visibility</span>View Demo</button><button class="wa-btn">${waIcon}WhatsApp</button></div>`;
+ $(".demo-btn",c).addEventListener("click",()=>openDemo(sv.name,sv.img));
+ $(".wa-btn",c).addEventListener("click",()=>{
+  let demo="-";try{demo=new URL(sv.img,location.href).href}catch(e){}
+  const msg=`${sv.greet}\n\n💬 ${sv.talk}\n\n🖼️ Demo image: ${demo}\n🏷️ Type: ${sv.type}\n\n✅ Benefits:\n${sv.benefits.map((x,k)=>`${k+1}. ${x}`).join("\n")}\n\n💰 Price: ${sv.price}`;
+  window.open(`https://wa.me/${+919914387458}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+ });
+ $("#packages").appendChild(c);
+});
+
+/* ---- NAV + info modal + layout ---- */
+$$(".nav button").forEach(btn=>btn.addEventListener("click",()=>{
+ $$(".nav button").forEach(b=>b.classList.toggle("active",b===btn));
+ $$(".page").forEach(p=>p.classList.toggle("active",p.id===btn.dataset.page));
+ window.scrollTo({top:0,behavior:"smooth"});
+}));
+const info={
+ aboutInfo:["About Suva Oscar","Suva Oscar is a professional website development and UI design service based in Mukerian, Punjab, India. We create modern, responsive and user-friendly websites for shops, restaurants, businesses and individuals across India. Our services include static, profile, business and e-commerce websites, with a focus on quality, reliability, transparent communication and affordable solutions. Your vision, our digital expertise."],
+ privacy:["Privacy Policy","At Suva Oscar, we respect your privacy and are committed to maintaining a safe and transparent online experience. We do not collect, store, track, sell, or share visitors' personal information with third parties for advertising or marketing purposes. Your privacy and trust are our priority. We take reasonable measures to protect our website and its users. Any external links on our website may follow their own privacy policies. We believe in transparency, security, and responsible digital services."],
+ help:["Help","Welcome to Suva Oscar! This platform showcases digital services, website projects, business solutions and useful information. You can explore different website categories, view projects, discover services and learn more about our work. If you need help, want to create a website, discuss a project or have any questions, you can connect directly with the developer through the available Contact or WhatsApp option. We are committed to providing clear communication, reliable support and professional digital solutions. Thank you for choosing Suva Oscar!"],
+ contactInfo:["Terms & Conditions","By accessing and using the Suva Oscar platform, you agree to these Terms and Conditions. All content, designs, services, images and information provided on this platform are intended for general informational and business purposes. Users agree not to misuse the platform, copy content without permission, or engage in any unauthorized activity. Website development services, pricing, features and delivery timelines may vary depending on project requirements and mutual agreement. External links may lead to third-party websites, which are governed by their own terms and policies. Suva Oscar reserves the right to update, modify or change these terms at any time without prior notice. For questions or assistance, please contact the developer through the official contact options."]
+};
+const modal=$("#modal");
+$$(".footer-links button[data-info]").forEach(b=>b.addEventListener("click",()=>{const [t,d]=info[b.dataset.info];$("#modalTitle").textContent=t;$("#modalText").textContent=d;modal.classList.add("show")}));
+$("#closeModal").addEventListener("click",()=>modal.classList.remove("show"));
+modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("show")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){modal.classList.remove("show");closeDemo()}});
+const topBar=$("#top"),appEl=$(".app");
+function fitTop(){appEl.style.paddingTop=(topBar.offsetHeight+16)+"px"}
+fitTop();addEventListener("resize",fitTop);
+if(window.ResizeObserver)new ResizeObserver(fitTop).observe(topBar);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitTop);
+
+/* ---- ADMIN (naya window: ?admin=1) ---- */
+function amsg(t,ok){const m=$("#aMsg");m.textContent=t;m.className="amsg "+(ok?"ok":"bad");m.hidden=false;toast(t,ok?2600:5000)}
+async function run(btn,fn){const o=btn.textContent;btn.disabled=true;try{await fn(t=>{btn.textContent=t})}catch(e){amsg("❌ "+errMsg(e),false)}btn.disabled=false;btn.textContent=o}
+function bindPick(inId,pvId,mode){
+ const inp=$(inId),pv=$(pvId);let blob=null;
+ inp.addEventListener("change",async()=>{
+  blob=null;pv.hidden=true;const f=inp.files[0];if(!f)return;
+  if(!f.type.startsWith("image/")){toast("Image Select");inp.value="";return}
+  try{
+   blob=await prepImage(f,mode);$("img",pv).src=URL.createObjectURL(blob);
+   $("span",pv).textContent="Final size: "+Math.round(blob.size/1024)+" KB"+(f.size>1048576?" (original "+(f.size/1048576).toFixed(1)+" MB, compress ho gayi)":"");
+   pv.hidden=false;
+  }catch(e){amsg("❌ "+errMsg(e),false);inp.value=""}
+ });
+ return{get:()=>blob,reset:()=>{blob=null;inp.value="";pv.hidden=true}};
+}
+function adminRow(box,img,round,title,sub,onDel){
+ const r=document.createElement("div");r.className="arow";
+ r.innerHTML=(img?`<img${round?' class="lg"':''} alt="">`:"")+'<div class="t"><span></span><small></small></div><button class="action" aria-label="Delete"><span class="ms">delete</span></button>';
+ if(img)$("img",r).src=img;$(".t span",r).textContent=title;$("small",r).textContent=sub;
+ $(".action",r).addEventListener("click",async()=>{if(!confirm("Are You Delete ?"))return;try{await withTimeout(onDel(),15000,"Delete time out");amsg("✅ Deleted",true)}catch(e){amsg("❌ "+errMsg(e),false)}});
+ box.appendChild(r);
+}
+function startLists(d){
+ const fill=(path,boxId,empty,build)=>d.ref(path).orderByChild("createdAt").on("value",snap=>{
+  const box=$(boxId);box.innerHTML="";const l=[];snap.forEach(ch=>{l.push({id:ch.key,...ch.val()})});l.reverse();
+  if(!l.length){box.innerHTML='<div class="empty">'+empty+'</div>';return}
+  l.forEach(x=>build(box,x));
+ },e=>amsg("❌ "+errMsg(e),false));
+ fill("posts","#aPosts","no posts",(b,p)=>adminRow(b,p.imageUrl,false,p.caption||"(No caption)","♥ "+(p.likes||0),()=>d.ref("posts/"+p.id).remove()));
+ fill("projects","#aProjects","No Projects",(b,p)=>adminRow(b,p.logoUrl,true,p.name,p.link,()=>d.ref("projects/"+p.id).remove()));
+}
+async function startAdmin(){
+ document.body.classList.add("is-admin");document.title="Admin | Suva Oscar";$("#adminApp").hidden=false;
+ if(!READY||!auth){amsg("❌ Do not Load Data refresh Page",false);return}
+ const st=$("#dbStat");st.textContent="Database connect ho raha hai...";
+ dbReady.then(d=>{if(d){st.textContent="✅ Database connected";st.className="dbstat ok"}else{st.textContent="❌ Database connect nahi hua. Firebase Console, Realtime Database mein URL dekhkar file ke DB_URLS mein sabse upar daalein.";st.className="dbstat bad"}});
+ try{await auth.setPersistence(firebase.auth.Auth.Persistence.NONE)}catch(e){}
+ try{await auth.signOut()}catch(e){}
+ const pickP=bindPick("#pImg","#pPv","wide"),pickJ=bindPick("#jLogo","#jPv","logo");
+ let listening=false;
+ auth.onAuthStateChanged(u=>{
+  $("#aLogin").hidden=!!u;$("#aPanel").hidden=!u;
+  if(u&&!listening){listening=true;getDb().then(startLists).catch(e=>amsg("❌ "+errMsg(e),false))}
+ });
+ $("#loginBtn").addEventListener("click",e=>{
+  if(!/^https?:$/.test(location.protocol))return amsg("❌Open In Hosting Page",false);
+  run(e.currentTarget,async set=>{set("Logging in...");await withTimeout(auth.signInWithEmailAndPassword($("#aEmail").value.trim(),$("#aPass").value),20000,"Login time out: internet check")});
+ });
+ $("#logoutBtn").addEventListener("click",()=>auth.signOut());
+ $("#postBtn").addEventListener("click",e=>run(e.currentTarget,async set=>{
+  const b=pickP.get(),cap=$("#pCap").value.trim();
+  if($("#pImg").files[0]&&!b)throw new Error("Image processing Try again later");
+  if(!b&&!cap)throw new Error("Image ya caption enter");
+  let imageUrl="";
+  if(b){set("1/2 Image upload...");imageUrl=await withTimeout(upload(b),45000,"Cloudinary upload atak gaya: Cloud name aur Unsigned preset check karein")}
+  set("2/2 Saving...");const d=await getDb();
+  await withTimeout(d.ref("posts").push({imageUrl,caption:cap,likes:0,createdAt:TS()}),15000,"Do not save Firebase please check database and rules");
+  pickP.reset();$("#pCap").value="";amsg("Post Upload Successfully",true);
+ }));
+ $("#projBtn").addEventListener("click",e=>run(e.currentTarget,async set=>{
+  const b=pickJ.get(),name=$("#jName").value.trim(),link=$("#jLink").value.trim();
+  if($("#jLogo").files[0]&&!b)throw new Error("Logo processing please try again later");
+  if(!name||!link)throw new Error("Name aur link enter");
+  let logoUrl="";
+  if(b){set("1/2 Logo upload...");logoUrl=await withTimeout(upload(b),45000,"Cloudinary upload atak gaya: Cloud name aur Unsigned preset check karein")}
+  set("2/2 Saving...");const d=await getDb();
+  await withTimeout(d.ref("projects").push({name,link,logoUrl,createdAt:TS()}),15000,"Not Save Please Check Your Database");
+  pickJ.reset();$("#jName").value="";$("#jLink").value="";amsg("Project  Upload Successfully",true);
+ }));
+}
+
+/* ---- Profile age (apne aap badhta hai) ---- */
+const PROFILE_START=new Date("2026-12-03T00:00:00+05:30"); /* start date: 3 Dec 2026, bas ek baar set hai */
+function timeAgo(d){
+ const s=Math.max(0,(Date.now()-d)/1000),m=s/60,h=m/60,dy=h/24;
+ const f=(n,u)=>n+" "+u+(n>1?"s":"")+" ago";
+ if(m<1)return"Just now";
+ if(h<1)return f(Math.floor(m),"minute");
+ if(dy<1)return f(Math.floor(h),"hour");
+ if(dy<7)return f(Math.floor(dy),"day");
+ if(dy<30)return f(Math.floor(dy/7),"week");
+ if(dy<365)return f(Math.max(1,Math.floor(dy/30.44)),"month");
+ return f(Math.max(1,Math.floor(dy/365.25)),"year");
+}
+function tickAge(){$("#ageTxt").textContent="Profile created · "+timeAgo(PROFILE_START)}
+tickAge();setInterval(tickAge,60000);
+
+/* ---- About: native share (profile image + link, 200 character) ---- */
+const soWa=$("#soWa");if(soWa)soWa.href="https://wa.me/"+919914387458;
+async function shareProfile(){
+ const url=location.href.split("#")[0].split("?")[0];
+ let head="Suva Oscar - Website Developer & UI Designer. Modern, responsive websites for shops, restaurants & businesses.";
+ const room=200-url.length-1;if(head.length>room)head=head.slice(0,Math.max(0,room-1)).trim()+"…";
+ const text=head+" "+url;
+ try{
+  const src=logoSrc();
+  if(logoOk&&src&&navigator.canShare){
+   const b=await (await fetch(src)).blob();
+   const f=new File([b],"profile."+((b.type||"image/jpeg").split("/")[1]||"jpg"),{type:b.type||"image/jpeg"});
+   if(navigator.canShare({files:[f]})){await navigator.share({files:[f],text});return}
+  }
+  if(navigator.share){await navigator.share({title:"Suva Oscar",text});return}
+  await navigator.clipboard.writeText(text);toast("Link copied");
+ }catch(e){if(e.name!=="AbortError")toast("Share Try Again")}
+}
+$("#shareProfile").addEventListener("click",shareProfile);
+
+/* ---- Koi bhi image click karne par full screen ---- */
+document.addEventListener("click",e=>{
+ const img=e.target.closest&&e.target.closest("img");
+ if(!img||img.closest("#viewer"))return;
+ const src=img.currentSrc||img.src;if(src)openDemo(img.alt||"Image",src);
+});
+
+/* ---- START ---- */
+if(ADMIN)startAdmin();
+else{if(READY){const e=$("#feedEmpty");e.textContent="Loading...";e.hidden=false}dbReady.then(startPublic)}
+
+
+/* ---- Install App (PWA) ---- */
+(function(){
+ if(typeof ADMIN!=="undefined"&&ADMIN)return;
+ const btns=[...document.querySelectorAll("#installBtn,#installTop")];
+ const KEY="appInstalled";
+ const inApp=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+ const test=location.search.includes("install");
+ const store=v=>{try{v?localStorage.setItem(KEY,"1"):localStorage.removeItem(KEY)}catch(e){}};
+ const show=v=>btns.forEach(b=>{b.hidden=!v});
+ let installed=false,deferred=null;
+ try{installed=localStorage.getItem(KEY)==="1"}catch(e){}
+
+ if("serviceWorker" in navigator&&location.protocol!=="file:")
+  navigator.serviceWorker.register("sw.js").catch(()=>{});
+
+ show(false);
+ if(!inApp&&((ios&&!installed)||test))show(true);
+
+ /* Browser ye tabhi bhejta hai jab app install ho sakti ho */
+ addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;store(false);if(!inApp)show(true)});
+ addEventListener("appinstalled",()=>{store(true);deferred=null;show(false)});
+
+ btns.forEach(b=>b.addEventListener("click",async()=>{
+  if(deferred){
+   const p=deferred;deferred=null;p.prompt();
+   const c=await p.userChoice;
+   if(c.outcome==="accepted"){store(true);show(false)}
+  }else if(ios){
+   toast("Safari mein Share button dabayein, phir 'Add to Home Screen' chunein",5000);
+  }else{
+   toast("Already App Download",5000);
+  }
+ }));
+})();
+</script>
+</body>
+</html>
