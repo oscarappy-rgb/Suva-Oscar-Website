@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oscarappy-rgb.github.io/Suva-Oscar-Website/sitemap.xml
